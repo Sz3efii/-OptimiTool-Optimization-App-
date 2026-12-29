@@ -1,4 +1,4 @@
-# #OptimiTool
+# #OptimiTool ( OptiTool )
 
 A lightweight, high-impact **Windows** optimization utility (PowerShell + WPF GUI) engineered to deliver real, noticeable gains in system responsiveness, lower input latency, and keep every change safely reversible.
 
